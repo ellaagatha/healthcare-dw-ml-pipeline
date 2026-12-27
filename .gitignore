@@ -1,0 +1,20 @@
+# Python & Environment
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Raw & processed data (keep .gitkeep)
+data/raw/*.csv
+data/processed/*.db
+data/processed/*.sqlite
+data/processed/*.csv
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.keras
