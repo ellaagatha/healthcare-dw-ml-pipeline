@@ -8,8 +8,8 @@ This project implements an end-to-end data pipeline covering **ETL (Extract, Tra
 
 ## 🏗️ System Architecture
 
-1. **Extract (`etl.py`)**: Extracts raw clinical and operational data from `data/raw/Healthcare Data Analysis for Readmission.csv`.
-2. **Transform (`etl.py`)**: Performs data cleansing (multi-format date parsing, deduplication), categorical attribute standardization, and feature engineering (`bed_occupancy_rate`, `outcome_code`, `is_readmitted`).
+1. **Extract (`etl.ipynb`)**: Extracts raw clinical and operational data from `data/raw/Healthcare Data Analysis for Readmission.csv`.
+2. **Transform (`etl.ipynb`)**: Performs data cleansing (multi-format date parsing, deduplication), categorical attribute standardization, and feature engineering (`bed_occupancy_rate`, `outcome_code`, `is_readmitted`).
 3. **Load & Dimensional Modeling (`etl.ipynb`)**: Populates a **Star Schema** database at `data/processed/dw_patient_outcome.db` consisting of:
    - **Fact Table**: `fact_patient_outcome`
    - **Dimension Tables**: `dim_patient`, `dim_hospital`, `dim_doctor`, `dim_diagnosis`, and `dim_time`
